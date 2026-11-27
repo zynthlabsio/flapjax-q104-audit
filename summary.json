@@ -1,0 +1,41 @@
+{
+  "task": "TSK-JNEHTD5J (FlapJax Series 3, Q104)",
+  "chain": "BSC (chainId 56)",
+  "token": "0x90c8889f428f9ebb77bb8f15cad3a50a9ac680df",
+  "treasury": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+  "window_cot": "2026-11-20 00:00:00 .. 23:59:59 COT (UTC-5)",
+  "window_utc": "2026-11-20T05:00:00Z .. 2026-11-21T05:00:00Z",
+  "first_block": 134635478,
+  "last_block": 134827416,
+  "first_block_ts_utc": "2026-11-20 05:00:00",
+  "last_block_ts_utc": "2026-11-21 04:59:59",
+  "num_transfers": 10,
+  "total_flapjax": "830,000",
+  "total_raw": "830000000000000000000000",
+  "distinct_recipients": 7,
+  "funder_groups": {
+    "0x72b39d562635d3e889af89880cc633ae2a284f8a": [
+      "0x8eefb57b8b45e0671aad79226033d24b0456bbd4"
+    ],
+    "0xa5a5491bca93dd4c076e4906e79e7673f4a5a142": [
+      "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c"
+    ]
+  },
+  "recipients_without_bnb_funder": [
+    "0x3caf985d1ab6fb0f62c5a50e4c696761577a469c",
+    "0x7cb74499c67a328df6dec491652faab2aed00bc3",
+    "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c",
+    "0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae",
+    "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6"
+  ],
+  "funders_that_are_recipients": [],
+  "treasury_funded_recipients": [],
+  "distinct_operators_implied": 2,
+  "unexplained_transfers": [],
+  "uncovered_tx": "0xa24d59b4988d4f90a62e8d6bdf081c07f361568126ae8f6d7c4f4cb5a1522913",
+  "balance_proof": {
+    "balance_at_first_block_minus_1": "818666348188660185963337672",
+    "balance_at_last_block": "817836348188660185963337672",
+    "delta_raw": "830000000000000000000000"
+  }
+}

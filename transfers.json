@@ -1,0 +1,122 @@
+[
+  {
+    "tx_hash": "0xa24d59b4988d4f90a62e8d6bdf081c07f361568126ae8f6d7c4f4cb5a1522913",
+    "block": 134709832,
+    "log_index": 250,
+    "from": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+    "to": "0x3caf985d1ab6fb0f62c5a50e4c696761577a469c",
+    "raw_value": "250000000000000000000000",
+    "amount_flapjax": "250,000",
+    "timestamp": 1795184274,
+    "time_utc": "2026-11-20 14:17:54",
+    "time_cot": "2026-11-20 09:17:54"
+  },
+  {
+    "tx_hash": "0xb42e9faf7eff6ab7d77c1ac9ef5706e1d77ea9c0a2d4038b70500b30b6af7d9a",
+    "block": 134709882,
+    "log_index": 439,
+    "from": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+    "to": "0x8eefb57b8b45e0671aad79226033d24b0456bbd4",
+    "raw_value": "250000000000000000000000",
+    "amount_flapjax": "250,000",
+    "timestamp": 1795184297,
+    "time_utc": "2026-11-20 14:18:17",
+    "time_cot": "2026-11-20 09:18:17"
+  },
+  {
+    "tx_hash": "0x2abeffbc7ec5a960261a4e4c582060c82f6aa220cc5716c77c3737aea74a958d",
+    "block": 134710095,
+    "log_index": 239,
+    "from": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+    "to": "0x3caf985d1ab6fb0f62c5a50e4c696761577a469c",
+    "raw_value": "50000000000000000000000",
+    "amount_flapjax": "50,000",
+    "timestamp": 1795184393,
+    "time_utc": "2026-11-20 14:19:53",
+    "time_cot": "2026-11-20 09:19:53"
+  },
+  {
+    "tx_hash": "0x38f0029a6347be8105910c0246d5c3ad95a1d7fbb4a8c10e59997d8af9983dd1",
+    "block": 134710146,
+    "log_index": 378,
+    "from": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+    "to": "0x8eefb57b8b45e0671aad79226033d24b0456bbd4",
+    "raw_value": "50000000000000000000000",
+    "amount_flapjax": "50,000",
+    "timestamp": 1795184416,
+    "time_utc": "2026-11-20 14:20:16",
+    "time_cot": "2026-11-20 09:20:16"
+  },
+  {
+    "tx_hash": "0xa58b1b955ae75a9de9ba426fa29ad3f3d283e8d75bd456b2ece1a705b6f3c906",
+    "block": 134710238,
+    "log_index": 307,
+    "from": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+    "to": "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c",
+    "raw_value": "25000000000000000000000",
+    "amount_flapjax": "25,000",
+    "timestamp": 1795184457,
+    "time_utc": "2026-11-20 14:20:57",
+    "time_cot": "2026-11-20 09:20:57"
+  },
+  {
+    "tx_hash": "0x5185fdf4881e03fde625f561fe897be4e0af14fd011df14d6d30b08afb46ecf3",
+    "block": 134740868,
+    "log_index": 352,
+    "from": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+    "to": "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c",
+    "raw_value": "25000000000000000000000",
+    "amount_flapjax": "25,000",
+    "timestamp": 1795198245,
+    "time_utc": "2026-11-20 18:10:45",
+    "time_cot": "2026-11-20 13:10:45"
+  },
+  {
+    "tx_hash": "0x076de3727cf5c15edd283d7712d1775c60841fb5b0b4bea7164014c56b43656a",
+    "block": 134814470,
+    "log_index": 220,
+    "from": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+    "to": "0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae",
+    "raw_value": "100000000000000000000000",
+    "amount_flapjax": "100,000",
+    "timestamp": 1795231372,
+    "time_utc": "2026-11-21 03:22:52",
+    "time_cot": "2026-11-20 22:22:52"
+  },
+  {
+    "tx_hash": "0xa66799aa0988acaf579e19b9cb17501945d3d26a5e515858f33d43d47e4d0848",
+    "block": 134814603,
+    "log_index": 486,
+    "from": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+    "to": "0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae",
+    "raw_value": "50000000000000000000000",
+    "amount_flapjax": "50,000",
+    "timestamp": 1795231432,
+    "time_utc": "2026-11-21 03:23:52",
+    "time_cot": "2026-11-20 22:23:52"
+  },
+  {
+    "tx_hash": "0x0edf63016beaa4171cbd1177259e6b68e5f7fc837a279fee0a887f2e51db142d",
+    "block": 134814738,
+    "log_index": 517,
+    "from": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+    "to": "0x7cb74499c67a328df6dec491652faab2aed00bc3",
+    "raw_value": "15000000000000000000000",
+    "amount_flapjax": "15,000",
+    "timestamp": 1795231493,
+    "time_utc": "2026-11-21 03:24:53",
+    "time_cot": "2026-11-20 22:24:53"
+  },
+  {
+    "tx_hash": "0xa2c6f3b696c06d722f0bd7089575629de4822f9d7ffc5ceb2b5f5402f5bb1da4",
+    "block": 134814786,
+    "log_index": 365,
+    "from": "0x7c34e9e21ee28a49ff0b84b61774119e6633359f",
+    "to": "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6",
+    "raw_value": "15000000000000000000000",
+    "amount_flapjax": "15,000",
+    "timestamp": 1795231514,
+    "time_utc": "2026-11-21 03:25:14",
+    "time_cot": "2026-11-20 22:25:14"
+  }
+]

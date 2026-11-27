@@ -1,0 +1,53 @@
+{
+  "0x3caf985d1ab6fb0f62c5a50e4c696761577a469c": {
+    "first_funder": null,
+    "first_funder_tx": null,
+    "note": "no incoming BNB transfer found (balance 0 at head, nonce 0)"
+  },
+  "0x7cb74499c67a328df6dec491652faab2aed00bc3": {
+    "first_funder": null,
+    "first_funder_tx": null,
+    "note": "no incoming BNB transfer found (balance 0 at head, nonce 0)"
+  },
+  "0x8eefb57b8b45e0671aad79226033d24b0456bbd4": {
+    "first_funder_block": 46636417,
+    "first_funder_time_utc": "2025-02-13 23:51:22",
+    "first_funder_time_cot": "2025-02-13 18:51:22",
+    "verified_first": true,
+    "balance_before_wei": "0",
+    "nonce_before": 0,
+    "first_funder": "0x72b39d562635d3e889af89880cc633ae2a284f8a",
+    "first_funder_tx": "0x8e123cc5fbf4bff0abe0081eeb63d259a4af4d87b7f8d54cd19ded71e1d8a3c2",
+    "funding_value_wei": "12424241900000000",
+    "category": "external",
+    "source": "Blast public BSC archive RPC (balance/nonce binary search + block scan)"
+  },
+  "0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c": {
+    "first_funder": null,
+    "first_funder_tx": null,
+    "note": "no incoming BNB transfer found (balance 0 at head, nonce 0)"
+  },
+  "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c": {
+    "first_funder_block": 132005597,
+    "first_funder_time_utc": "2026-11-06 12:04:40",
+    "first_funder_time_cot": "2026-11-06 07:04:40",
+    "verified_first": true,
+    "balance_before_wei": "0",
+    "nonce_before": 0,
+    "first_funder": "0xa5a5491bca93dd4c076e4906e79e7673f4a5a142",
+    "first_funder_tx": "0x9a2aad5e93baea6dbee144b4a9615172a6dd82eddd26007186436a39caa27639",
+    "funding_value_wei": "193009353538407",
+    "category": "external",
+    "source": "Blast public BSC archive RPC (balance/nonce binary search + block scan)"
+  },
+  "0xdb93a0eb1c994ac5679ada5cbfd76a32f424f5ae": {
+    "first_funder": null,
+    "first_funder_tx": null,
+    "note": "no incoming BNB transfer found (balance 0 at head, nonce 0)"
+  },
+  "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6": {
+    "first_funder": null,
+    "first_funder_tx": null,
+    "note": "no incoming BNB transfer found (balance 0 at head, nonce 0)"
+  }
+}
